@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple Online Store</title>
+  <style>
+    body {font-family: Arial; margin:0; background:#f5f5f5;}
+    header {background:#222; color:#fff; text-align:center; padding:15px;}
+    nav {background:#333; text-align:center; padding:10px;}
+    nav a {color:#fff; margin:10px; text-decoration:none;}
+    section {padding:20px;}
+    h2 {text-align:center;}
+
+    .product, .cart-box, form {
+      background:#fff;
+      width:80%;
+      margin:10px auto;
+      padding:10px;
+      border:1px solid #ccc;
+      border-radius:5px;
+    }
+
+    .product-title {font-weight:bold;}
+    .price {color:#e67e22; font-weight:bold;}
+
+    button, .btn {
+      background:#222; color:#fff;
+      border:none; padding:6px 10px; border-radius:4px;
+      cursor:pointer; text-decoration:none; display:inline-block;
+    }
+
+    table {width:100%; border-collapse:collapse; margin-top:5px;}
+    th, td {border:1px solid #ccc; padding:5px; text-align:center;}
+
+    label {display:block; margin-top:5px;}
+    input, textarea, select {
+      width:100%; padding:5px; margin-top:3px;
+      border:1px solid #aaa; border-radius:4px;
+    }
+
+    footer {background:#222; color:#fff; text-align:center; padding:10px; margin-top:20px;}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Mini Store</h1>
+  <p>Clothes • Electronics • Crafts</p>
+</header>
+
+<nav>
+  <a href="#products">Products</a>
+  <a href="#cart">Cart</a>
+  <a href="#checkout">Checkout</a>
+</nav>
+
+<!-- PRODUCTS -->
+<section id="products">
+  <h2>Products</h2>
+
+  <div class="product">
+    <div class="product-title">T-Shirt (Clothes)</div>
+    <p>Comfortable cotton t-shirt.</p>
+    <p class="price">$15</p>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <div class="product-title">Headphones (Electronics)</div>
+    <p>Simple wired headphones.</p>
+    <p class="price">$25</p>
+    <button>Add to Cart</button>
+  </div>
+
+  <div class="product">
+    <div class="product-title">Handmade Bracelet (Craft)</div>
+    <p>Colorful beaded bracelet.</p>
+    <p class="price">$10</p>
+    <button>Add to Cart</button>
+  </div>
+</section>
+
+<!-- SHOPPING CART -->
+<section id="cart">
+  <h2>Shopping Cart (Example)</h2>
+
+  <div class="cart-box">
+    <p>This is a simple example cart (static).</p>
+
+    <table>
+      <tr>
+        <th>Product</th>
+        <th>Qty</th>
+        <th>Price</th>
+      </tr>
+      <tr>
+        <td>T-Shirt</td>
+        <td>1</td>
+        <td>$15</td>
+      </tr>
+      <tr>
+        <td>Headphones</td>
+        <td>1</td>
+        <td>$25</td>
+      </tr>
+      <tr>
+        <th colspan="2">Total</th>
+        <th>$40</th>
+      </tr>
+    </table>
+
+    <br>
+    <a href="#checkout" class="btn">Go to Checkout</a>
+  </div>
+</section>
+
+<!-- CHECKOUT -->
+<section id="checkout">
+  <h2>Checkout</h2>
+
+  <form>
+    <h3>Customer Details</h3>
+    <label>Name:</label>
+    <input type="text" required>
+
+    <label>Email:</label>
+    <input type="email" required>
+
+    <label>Address:</label>
+    <textarea required></textarea>
+
+    <h3>Payment</h3>
+    <label>Payment Method:</label>
+    <select>
+      <option>Credit Card</option>
+      <option>Debit Card</option>
+      <option>Cash on Delivery</option>
+    </select>
+
+    <label>Card Number (if card):</label>
+    <input type="text" placeholder="XXXX-XXXX-XXXX-XXXX">
+
+    <br><br>
+    <button type="submit">Place Order</button>
+  </form>
+</section>
+
+<footer>
+  © 2025 Mini Store | Demo HTML & CSS Only
+</footer>
+
+</body>
+</html>
